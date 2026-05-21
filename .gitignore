@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+# ptt_monitor.db  # 如果您希望保留歷史紀錄則註解此行，否則建議不追蹤資料庫檔案
+
+# Logs
+*.log

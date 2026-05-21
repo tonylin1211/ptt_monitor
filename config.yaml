@@ -1,0 +1,28 @@
+# PTT 關鍵字監控設定檔
+
+# 監控目標
+target:
+  boards: ["MacShop", "mobilesales"]  # 要監控的看板清單
+  keywords: ["MacBook Air", "Mac Mini"]  # 要追蹤的關鍵字
+  time_range_hours: 72  # 只抓取 N 小時內發布的文章
+  check_interval_minutes: 30  # 掃描間隔時間（分鐘）
+
+# 通知設定
+notifications:
+  telegram:
+    enabled: true
+    bot_token: "8838804147:AAFazuLGt5sbZ4yLGz9Wd0JOBAZwedT8ykg"  # Telegram Bot Token
+    chat_id: "5996130095"    # 您的 Telegram Chat ID
+  teams_webhook_url: ""  # Teams Incoming Webhook URL (留空則不使用)
+  
+  email:
+    enabled: false  # 是否啟用 Email 通知
+    smtp_server: "smtp.gmail.com"
+    smtp_port: 587
+    sender_email: ""
+    sender_password: ""  # 若為 Gmail 請使用應用程式密碼
+    receiver_email: ""
+
+# 資料庫設定
+database:
+  path: "ptt_monitor.db"
